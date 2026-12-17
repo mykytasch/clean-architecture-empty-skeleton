@@ -26,3 +26,12 @@ Minimalistic, zero-logic project scaffold following clean architecture principle
 ├── models.py
 └── requirements.txt
 ```
+
+
+## Run locally
+
+Run `python3 launch_textureforge_ai.py` from an empty directory containing the script. It creates `texture_forge_ai/` in the current directory and overwrites matching generated files.
+
+## Check the generated output
+
+Confirm that the generated folders match the structure above, then run `python3 texture_forge_ai/main.py`. The generated entry point prints a welcome message. This scaffold has no automated test suite.
